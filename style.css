@@ -1,0 +1,32 @@
+body {
+  background-color: #1a3c34; 
+  font-family: Arial, sans-serif;
+}
+
+.box {
+    border: 5px solid red;
+    width: 600px;
+    background-color: black;
+}
+
+h1 {
+  color: white;
+  background-color: brown;
+  text-align: center;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+.div1{
+    background-color: aquamarine;
+    margin: 20px;
+}
+
+.div2{
+    background-color: aquamarine;
+    margin: 20px;
+}
+
+p{
+}
